@@ -1,0 +1,26 @@
+/* Godot Check screen layout on top of ui.css */
+.side .side-list{flex:none}
+.side .lang{margin-top:auto}
+.recent-row{display:flex;gap:4px;align-items:stretch}
+.recent-row .nav{flex:1;min-width:0}
+.recent-row .forget{flex:none;padding:4px 8px}
+.progress-wrap{margin-bottom:12px}
+.progress-wrap span{color:var(--muted);font-size:13px}
+.filters-row{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:12px}
+.filters-row .field{margin-bottom:0}
+.filters-row .grow{flex:1;min-width:200px}
+.finding-file{font-family:Consolas, monospace;font-size:12.5px;word-break:break-all}
+.row-actions{display:flex;gap:6px;flex-wrap:wrap}
+.row-actions .btn{padding:5px 10px;font-size:12px}
+.two-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:1000px){.two-cols{grid-template-columns:1fr}}
+.small-list{margin:6px 0 0;padding-left:18px;color:var(--muted)}
+.small-list li{margin:2px 0}
+.settings-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0 14px}
+.findings-table{table-layout:fixed}
+.findings-table th:nth-child(1),.findings-table td:nth-child(1){width:96px}
+.findings-table th:nth-child(2),.findings-table td:nth-child(2){width:132px}
+.findings-table th:nth-child(3),.findings-table td:nth-child(3){width:184px}
+.findings-table th:nth-child(4),.findings-table td:nth-child(4){width:44px}
+.findings-table th:nth-child(6),.findings-table td:nth-child(6){width:136px}
+.findings-table td{overflow-wrap:anywhere;vertical-align:top}
